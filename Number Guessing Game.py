@@ -1,20 +1,15 @@
-#Imports Random Number
 import random
-
 attempts_list = []
-#Monitor Attempts
 def score():
     if len(attempts_list) <= 0:
         print("There is currently no high score, it's yours for the taking!")
     else:
         print(f"The current high score is {min(attempts_list)} attempts")
-#Monitor Game Module
 def game():
     random_number = int(random.randint(1, 10))
     print("Hello traveler! Welcome to the game of guesses!")
     player_name = input("What is your name? ")
     wanna_play = input(f"Hi, {player_name}, would you like to play? (Enter Yes/No) ")
-
     attempts = 0
     score()
 
